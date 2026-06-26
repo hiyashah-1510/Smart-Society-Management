@@ -164,18 +164,6 @@ http://localhost:5173
 
 ---
 
-# 🔑 Environment Variables
-
-Create a `.env` file inside the `server` folder.
-
-```env
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-PORT=9013
-```
-
----
-
 # 🔌 API Base URL
 
 ```text
